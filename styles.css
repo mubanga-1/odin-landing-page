@@ -16,7 +16,8 @@ nav,
 nav ul,
 .modes,
 .img-wrapper,
-.layer {
+.layer,
+.cta-box {
   display: flex;
 }
 
@@ -88,6 +89,12 @@ nav a,
   width: 70rem;
   height: 30rem;
   object-fit: cover;
+  transition: 0.8s ease;
+}
+
+.hero-img:hover {
+  filter: brightness(75%);
+  cursor: pointer;
 }
 
 .caption {
@@ -115,17 +122,21 @@ nav a,
 }
 
 .transport {
+  height: 100vh;
   padding-top: 3rem;
 }
 
-.transport-heading {
-  color: #1f2937;
+.section-heading {
   font-size: 3.6rem;
   text-align: center;
 }
 
+.transport-heading {
+  color: #1f2937;
+}
+
 .modes {
-  margin-top: 5rem;
+  margin-top: 8rem;
   justify-content: center;
   gap: 5rem;
   padding-bottom: 4rem;
@@ -172,4 +183,77 @@ nav a,
   width: 35rem;
   text-align: center;
   margin-top: 2rem;
+}
+
+.showcase {
+  height: 120vh;
+  background-color: #e5e7eb;
+  padding: 4.5rem 6rem;
+}
+
+.showcase-brief {
+  font-size: 1.8rem;
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.reasons {
+  margin-top: 4rem;
+  font-size: 1.8rem;
+}
+
+.reasons .wrapper {
+  margin-bottom: 2.5rem;
+}
+
+.reasons li {
+  font-weight: bold;
+}
+
+.call-to-action {
+  padding: 5rem;
+}
+
+.cta-box {
+  background-color: #3882f6;
+  width: 85%;
+  margin: 0 auto;
+  color: #fff;
+  padding: 5rem 12rem;
+  justify-content: space-between;
+  border-radius: 15px;
+}
+
+.cta-heading {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.cta-text {
+  font-size: 1.6rem;
+}
+
+.cta-box .right {
+  align-self: center;
+}
+
+.cta-btn {
+  background-color: #3882f6;
+  border: 1px solid #fff;
+  padding: 0.5rem 1.5rem;
+  color: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+footer {
+  background-color: #1f2937;
+  color: #fff;
+}
+
+footer .copyright {
+  padding: 1rem;
+  font-size: 1.6rem;
+  text-align: center;
 }
