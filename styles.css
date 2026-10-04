@@ -1,0 +1,64 @@
+html {
+  font-size: 62.5%;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+nav,
+nav ul {
+  display: flex;
+}
+
+nav {
+  justify-content: space-between;
+  padding-top: 3.2rem;
+  padding-bottom: 2rem;
+}
+
+nav .logo {
+  font-size: 2.4rem;
+}
+
+nav .logo:hover {
+  cursor: pointer;
+}
+
+nav ul {
+  gap: 1.6rem;
+}
+
+nav .right li {
+  list-style-type: none;
+}
+
+nav a {
+  font-size: 1.8rem;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: 0.5s ease;
+}
+
+nav a:hover {
+  color: #e3e3e3;
+  border-bottom: 1px solid #e3e2e3;
+}
+
+nav .logo,
+nav a {
+  color: #f1f1f2;
+}
+
+nav,
+.hero {
+  padding-left: 10rem;
+  padding-right: 10rem;
+  background-color: #1f2937;
+}
